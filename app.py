@@ -20,7 +20,7 @@ import graphics as g
 import story
 
 ROOT = Path(__file__).resolve().parent
-LIVE_URL = "https://are-you-really-surviving-the-titanic.streamlit.app/"
+LIVE_URL = "https://are-you-surviving-the-titanic.streamlit.app/"
 
 st.set_page_config(page_title="Would You Survive the Titanic?", page_icon="🚢", layout="wide")
 
