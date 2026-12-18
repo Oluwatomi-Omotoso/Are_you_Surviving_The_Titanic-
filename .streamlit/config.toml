@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+primaryColor = "#e9b949"
+backgroundColor = "#08131f"
+secondaryBackgroundColor = "#13253a"
+textColor = "#ece6d8"
+
+[server]
+runOnSave = false

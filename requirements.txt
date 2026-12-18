@@ -1,0 +1,10 @@
+streamlit>=1.51
+altair>=5
+pandas
+numpy
+scikit-learn==1.7.2
+joblib
+# only needed for the notebook in models/
+matplotlib
+seaborn
+lightgbm
