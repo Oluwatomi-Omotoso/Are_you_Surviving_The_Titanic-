@@ -1,13 +1,4 @@
-"""
-Would You Survive the Titanic?  An interactive Streamlit app.
 
-Flow: board the ship (ticket -> about you -> companions) -> live the night of
-14-15 April 1912 minute by minute -> find out your fate, then play with
-"what if" scenarios, meet your real-passenger lookalikes and see how people
-like you actually fared.
-
-Run with:  streamlit run app.py
-"""
 
 from __future__ import annotations
 
