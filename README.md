@@ -6,7 +6,7 @@ Let's take a hypothetical situation and say you were on the Titanic. Would you h
 
 This is an interactive Streamlit app that puts you on board, walks you through the night of 14 April 1912, and then uses a machine-learning model trained on real passenger records to work out your chances.
 
-Live demo here: https://wouldyousurvivethetitanic-oluwatomiomotoso.streamlit.app/
+Live demo here: https://are-you-surviving-the-titanic.streamlit.app/
 
 -------------------------------------------------
 
